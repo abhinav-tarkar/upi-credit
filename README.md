@@ -1,10 +1,10 @@
 # UPI × Credit
 
-[![Live](https://img.shields.io/badge/Live_dashboard-open-c6ff3d?style=flat-square&logo=github&logoColor=black)](https://abhinavspambox.github.io/projects/upi-credit/) ![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-success?style=flat-square) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![Live](https://img.shields.io/badge/Live_dashboard-open-c6ff3d?style=flat-square&logo=github&logoColor=black)](https://abhinav-tarkar.github.io/projects/upi-credit/) ![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-success?style=flat-square) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 **Everyday spending in India lives on the UPI QR code.** This project measures how far UPI has pulled away from credit cards and designs a "credit on QR" product for a premium card issuer.
 
-[**Live dashboard**](https://abhinavspambox.github.io/projects/upi-credit/) · [Portfolio](https://abhinavspambox.github.io/) · [Dataset](https://github.com/abhinavspambox/india-payments-data)
+[**Live dashboard**](https://abhinav-tarkar.github.io/projects/upi-credit/) · [Portfolio](https://abhinav-tarkar.github.io/) · [Dataset](https://github.com/abhinav-tarkar/india-payments-data)
 
 ![UPI × Credit dashboard](docs/screenshot.png)
 
@@ -31,12 +31,12 @@ Do premium cardholders want rewards on small QR payments at all? Planned test: 8
 
 ## How to use
 
-**1. View it online (no setup).** Open the [live dashboard](https://abhinavspambox.github.io/projects/upi-credit/). It works on phones and desktops.
+**1. View it online (no setup).** Open the [live dashboard](https://abhinav-tarkar.github.io/projects/upi-credit/). It works on phones and desktops.
 
 **2. Run it on your computer.** You need [Python 3](https://www.python.org/downloads/). Nothing else to install: the script uses only the standard library.
 
 ```bash
-git clone https://github.com/abhinavspambox/upi-credit.git
+git clone https://github.com/abhinav-tarkar/upi-credit.git
 cd upi-credit
 python3 analysis.py        # on Windows: python analysis.py
 ```
@@ -45,7 +45,7 @@ It reads `data.csv` (UPI) and `card_monthly.csv` (cards) and prints a month-by-m
 
 To view the dashboard offline, open `index.html` in any browser (double-click it). It's a single self-contained file, so no server is needed.
 
-**3. Reuse the data.** The CSV files open in Excel or Google Sheets and load with one line of pandas. Every row has a `source_url`, so you can check any number against the original release. For the same data across all projects, see [India Payments Data](https://github.com/abhinavspambox/india-payments-data).
+**3. Reuse the data.** The CSV files open in Excel or Google Sheets and load with one line of pandas. Every row has a `source_url`, so you can check any number against the original release. For the same data across all projects, see [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data).
 
 ## Files
 
@@ -58,4 +58,4 @@ To view the dashboard offline, open `index.html` in any browser (double-click it
 
 ---
 
-Part of [Abhinav Kumar Tarkar's product portfolio](https://abhinavspambox.github.io/). Figures are compiled from public RBI and NPCI releases as reported in the press; every row links to its source. Product proposals are my own and do not reflect any employer's plans.
+Part of [Abhinav Kumar Tarkar's product portfolio](https://abhinav-tarkar.github.io/). Figures are compiled from public RBI and NPCI releases as reported in the press; every row links to its source. Product proposals are my own and do not reflect any employer's plans.
