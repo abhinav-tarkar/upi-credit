@@ -15,7 +15,7 @@
 | UPI transactions, Nov 2026 | 24.72 billion (record: 25.47 billion in Oct) |
 | UPI value, Nov 2026 | ₹31.13 lakh crore |
 | Average UPI payment, Jan → Nov 2026 | ₹1,306 → ₹1,259 |
-| UPI value vs all card spend, each month Jan–Sep 2026 | 13.5× to 15.2× |
+| UPI value vs all card spend, each month Jan–Oct 2026 | 12.9× to 15.2× |
 
 Only RuPay credit cards can be linked to UPI, and they already carry about 38% of credit card transactions by volume but about 8% by value (Bernstein, Oct 2025).
 
