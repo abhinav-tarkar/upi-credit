@@ -25,6 +25,8 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
+      - name: The page matches the data
+        run: python validate.py
       - name: The analysis runs
         run: python analysis.py
       - name: Committed files are unchanged

@@ -53,7 +53,7 @@ jobs:
         if: steps.copy.outputs.changed == 'yes'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          { echo "New numbers from [india-payments-data](https://github.com/abhinav-tarkar/india-payments-data)."; echo; echo '```diff'; cat "$RUNNER_TEMP/changes.txt"; echo '```'; echo; echo "Result of this project's own scripts with the new data. Anything marked FAIL, such as chart values typed into the page, still needs an edit:"; echo; echo '```text'; for f in analysis.py; do python3 $f 2>&1 | tail -n 25 || true; done; echo '```'; } > "$RUNNER_TEMP/body.md"
+          { echo "New numbers from [india-payments-data](https://github.com/abhinav-tarkar/india-payments-data)."; echo; echo '```diff'; cat "$RUNNER_TEMP/changes.txt"; echo '```'; echo; echo "Result of this project's own scripts with the new data. Anything marked FAIL, such as chart values typed into the page, still needs an edit:"; echo; echo '```text'; for f in validate.py analysis.py; do python3 $f 2>&1 | tail -n 25 || true; done; echo '```'; } > "$RUNNER_TEMP/body.md"
           cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
           git checkout -q -B data-sync
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qam "Update data from india-payments-data"
