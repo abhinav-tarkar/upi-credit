@@ -53,6 +53,8 @@ To view the dashboard offline, open `index.html` in any browser (double-click it
 
 | File | Contents |
 | --- | --- |
+| `index.html`, `fonts/` | The live page. The portfolio website holds an identical copy and checks it: change it here first |
+| `validate.py` | Checks that the numbers on the page match the data |
 | `data.csv` | UPI volume and value by month, Jan–Nov 2026, with source links |
 | `card_monthly.csv` | Credit card spend by month, for the UPI-vs-cards comparison |
 | `analysis.py` | Reproduces every number on the dashboard |
